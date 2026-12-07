@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:26:40.737530+09:00",
+  "generated_at": "2026-12-07T10:43:20.224083+09:00",
   "weather": {
     "weather": "cloudy",
     "label": "曇り",
@@ -147,12 +147,11 @@
     "nikkei_fut": {
       "label": "日経225先物",
       "symbol": "NIY=F",
-      "value": 60150.0,
-      "change_pct": -2.65,
+      "value": 59805.0,
+      "change_pct": -0.57,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        62540.0,
         62705.0,
         64335.0,
         64880.0,
@@ -181,7 +180,8 @@
         61190.0,
         61150.0,
         61785.0,
-        60150.0
+        60150.0,
+        59805.0
       ],
       "ok": true,
       "judgment": {
@@ -193,12 +193,11 @@
     "topix": {
       "label": "TOPIX(1306連動)",
       "symbol": "1306.T",
-      "value": 411.2,
-      "change_pct": -1.81,
+      "value": 409.5,
+      "change_pct": -0.41,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        420.6,
         416.3,
         418.4,
         420.6,
@@ -227,7 +226,8 @@
         411.0,
         411.9,
         418.8,
-        411.2
+        411.2,
+        409.5
       ],
       "ok": true,
       "judgment": {
@@ -241,12 +241,11 @@
     "usdjpy": {
       "label": "ドル円",
       "symbol": "JPY=X",
-      "value": 160.93,
-      "change_pct": 0.22,
+      "value": 160.87,
+      "change_pct": -0.04,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        156.83,
         157.528,
         157.993,
         157.833,
@@ -275,7 +274,8 @@
         159.611,
         160.71,
         160.578,
-        160.935
+        160.935,
+        160.867
       ],
       "ok": true,
       "judgment": {
@@ -287,12 +287,11 @@
     "dxy": {
       "label": "ドルインデックス",
       "symbol": "DX-Y.NYB",
-      "value": 104.9,
-      "change_pct": -0.13,
+      "value": 105.0,
+      "change_pct": 0.09,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        101.81,
         101.96,
         102.32,
         102.19,
@@ -321,7 +320,8 @@
         104.72,
         104.84,
         105.04,
-        104.9
+        104.9,
+        104.995
       ],
       "ok": true,
       "judgment": {
@@ -507,12 +507,11 @@
     "oil": {
       "label": "原油(WTI)",
       "symbol": "CL=F",
-      "value": 83.15,
-      "change_pct": -1.43,
+      "value": 83.98,
+      "change_pct": 1.0,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        103.27,
         101.76,
         99.9,
         102.78,
@@ -541,7 +540,8 @@
         86.41,
         86.99,
         84.36,
-        83.15
+        83.15,
+        83.98
       ],
       "ok": true,
       "judgment": {
@@ -553,12 +553,11 @@
     "gold": {
       "label": "金",
       "symbol": "GC=F",
-      "value": 3783.3,
-      "change_pct": 0.33,
+      "value": 3797.8,
+      "change_pct": 0.38,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        4007.8999,
         4038.3999,
         4074.6001,
         4051.6001,
@@ -587,7 +586,8 @@
         3627.7,
         3679.5,
         3770.8999,
-        3783.3
+        3783.3,
+        3797.8
       ],
       "ok": true,
       "judgment": {
@@ -599,12 +599,11 @@
     "copper": {
       "label": "銅",
       "symbol": "HG=F",
-      "value": 5.58,
-      "change_pct": -0.71,
+      "value": 5.64,
+      "change_pct": 1.08,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        6.476,
         6.508,
         6.622,
         6.6415,
@@ -633,7 +632,8 @@
         5.504,
         5.589,
         5.618,
-        5.578
+        5.578,
+        5.6385
       ],
       "ok": true,
       "judgment": {
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "大型クロマグロ漁獲枠 25%増決定"
+        "title": "日銀 1.5%程度に今月利上げへ"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "ホンダ社長に49歳の四竈氏昇格へ"
+        "title": "米国株 1日23時間取引を開始へ"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "エヌビディア 内部統制に重大不備"
+        "title": "居酒屋倒産 過去最多ペースの実情"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "老舗かまぼこ製造 倒産廃業相次ぐ"
+        "title": "三菱自 ダカール・ラリー復帰検討"
       }
     ],
     "headline_count": 12
