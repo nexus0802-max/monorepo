@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:24:15.416991+09:00",
+  "generated_at": "2026-12-13T17:21:59.971145+09:00",
   "weather": {
     "weather": "rain",
     "label": "雨",
@@ -147,8 +147,8 @@
     "nikkei_fut": {
       "label": "日経225先物",
       "symbol": "NIY=F",
-      "value": 56815.0,
-      "change_pct": -2.33,
+      "value": 58570.0,
+      "change_pct": 0.69,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
@@ -181,7 +181,7 @@
         59620.0,
         60400.0,
         58170.0,
-        56815.0
+        58570.0
       ],
       "ok": true,
       "judgment": {
@@ -599,8 +599,8 @@
     "copper": {
       "label": "銅",
       "symbol": "HG=F",
-      "value": 5.39,
-      "change_pct": -1.57,
+      "value": 5.46,
+      "change_pct": -0.2,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
@@ -633,7 +633,7 @@
         5.5025,
         5.5785,
         5.475,
-        5.389
+        5.464
       ],
       "ok": true,
       "judgment": {
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "旅行業の倒産 前年の1.4倍に増加"
+        "title": "賃上げでも生活苦 見えない負担"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "減税控え 食品値上げ前倒しの動き"
+        "title": "米国産ジャガイモ病害 別型が発生"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "楽天証券 露呈した事後対応の不備"
+        "title": "「退職給付金」ビジネス 問題点は"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "箱根駅伝シューズ競争 ミズノ逆襲"
+        "title": "全日空 会員サービスを一時停止"
       }
     ],
     "headline_count": 12
