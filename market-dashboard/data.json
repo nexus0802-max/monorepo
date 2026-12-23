@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:08:21.992205+09:00",
+  "generated_at": "2026-12-24T08:56:12.730993+09:00",
   "weather": {
     "weather": "partly_cloudy",
     "label": "薄曇り",
@@ -9,8 +9,8 @@
     "sp500": {
       "label": "S&P500",
       "symbol": "^GSPC",
-      "value": 7318.07,
-      "change_pct": -0.42,
+      "value": 7378.44,
+      "change_pct": 0.4,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
@@ -43,22 +43,22 @@
         7196.6001,
         7301.3301,
         7349.1602,
-        7318.0698
+        7378.4399
       ],
       "ok": true,
       "judgment": {
-        "stars": 2,
+        "stars": 3,
         "color": "warn",
-        "label": "軟調"
+        "label": "中立"
       }
     },
     "nasdaq100": {
       "label": "NASDAQ100",
       "symbol": "^NDX",
-      "value": 27528.26,
-      "change_pct": -1.33,
+      "value": 27865.04,
+      "change_pct": -0.12,
       "above_ma20": true,
-      "above_ma50": false,
+      "above_ma50": true,
       "sparkline": [
         27740.7891,
         28374.25,
@@ -89,20 +89,20 @@
         27406.2891,
         27826.7598,
         27897.9199,
-        27528.2559
+        27865.043
       ],
       "ok": true,
       "judgment": {
-        "stars": 2,
+        "stars": 3,
         "color": "warn",
-        "label": "軟調"
+        "label": "中立"
       }
     },
     "russell2000": {
       "label": "ラッセル2000",
       "symbol": "^RUT",
-      "value": 2676.87,
-      "change_pct": -0.7,
+      "value": 2688.78,
+      "change_pct": -0.26,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
@@ -135,7 +135,7 @@
         2667.8601,
         2687.1699,
         2695.6599,
-        2676.8665
+        2688.7798
       ],
       "ok": true,
       "judgment": {
@@ -147,12 +147,11 @@
     "nikkei_fut": {
       "label": "日経225先物",
       "symbol": "NIY=F",
-      "value": 60920.0,
-      "change_pct": -0.81,
+      "value": 61110.0,
+      "change_pct": 0.74,
       "above_ma20": true,
-      "above_ma50": false,
+      "above_ma50": true,
       "sparkline": [
-        59910.0,
         61885.0,
         61198.0,
         61065.0,
@@ -181,25 +180,24 @@
         61565.0,
         61500.0,
         61415.0,
-        60920.0
+        60660.0,
+        61110.0
       ],
       "ok": true,
       "judgment": {
-        "stars": 2,
-        "color": "warn",
-        "label": "軟調"
+        "stars": 4,
+        "color": "good",
+        "label": "良好"
       }
     },
     "topix": {
       "label": "TOPIX(1306連動)",
       "symbol": "1306.T",
-      "value": 404.3,
-      "change_pct": 0.9,
+      "value": 409.5,
+      "change_pct": -0.68,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        388.6,
-        402.1,
         410.5,
         413.9,
         414.3,
@@ -227,13 +225,15 @@
         398.4,
         393.9,
         400.7,
-        404.3
+        404.3,
+        412.3,
+        409.5
       ],
       "ok": true,
       "judgment": {
-        "stars": 3,
+        "stars": 2,
         "color": "warn",
-        "label": "中立"
+        "label": "軟調"
       }
     }
   },
@@ -241,8 +241,8 @@
     "usdjpy": {
       "label": "ドル円",
       "symbol": "JPY=X",
-      "value": 161.6,
-      "change_pct": -0.06,
+      "value": 161.84,
+      "change_pct": 0.09,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
@@ -275,7 +275,7 @@
         161.496,
         161.691,
         161.692,
-        161.597
+        161.839
       ],
       "ok": true,
       "judgment": {
@@ -287,8 +287,8 @@
     "dxy": {
       "label": "ドルインデックス",
       "symbol": "DX-Y.NYB",
-      "value": 106.13,
-      "change_pct": -0.03,
+      "value": 106.35,
+      "change_pct": 0.18,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
@@ -321,7 +321,7 @@
         106.05,
         106.29,
         106.16,
-        106.126
+        106.352
       ],
       "ok": true,
       "judgment": {
@@ -367,8 +367,8 @@
     "sox": {
       "label": "SOX(半導体)",
       "symbol": "^SOX",
-      "value": 9662.63,
-      "change_pct": -4.57,
+      "value": 9831.26,
+      "change_pct": -2.91,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
@@ -401,7 +401,7 @@
         10180.0303,
         10194.4102,
         10125.6201,
-        9662.6348
+        9831.2646
       ],
       "ok": true,
       "judgment": {
@@ -413,8 +413,8 @@
     "banks": {
       "label": "銀行(KBE)",
       "symbol": "KBE",
-      "value": 56.7,
-      "change_pct": 0.07,
+      "value": 57.02,
+      "change_pct": 0.64,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
@@ -447,7 +447,7 @@
         56.5437,
         56.643,
         56.66,
-        56.7
+        57.02
       ],
       "ok": true,
       "judgment": {
@@ -459,8 +459,8 @@
     "energy": {
       "label": "エネルギー(XLE)",
       "symbol": "XLE",
-      "value": 61.45,
-      "change_pct": 1.49,
+      "value": 61.54,
+      "change_pct": 1.64,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
@@ -493,7 +493,7 @@
         58.301,
         59.652,
         60.55,
-        61.45
+        61.54
       ],
       "ok": true,
       "judgment": {
@@ -507,12 +507,11 @@
     "oil": {
       "label": "原油(WTI)",
       "symbol": "CL=F",
-      "value": 84.3,
-      "change_pct": 2.88,
-      "above_ma20": true,
+      "value": 81.21,
+      "change_pct": -3.71,
+      "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        86.04,
         86.53,
         88.74,
         88.56,
@@ -541,7 +540,8 @@
         81.51,
         81.25,
         81.94,
-        84.3
+        84.34,
+        81.21
       ],
       "ok": true,
       "judgment": {
@@ -553,12 +553,11 @@
     "gold": {
       "label": "金",
       "symbol": "GC=F",
-      "value": 3621.4,
-      "change_pct": -0.4,
+      "value": 3638.0,
+      "change_pct": 0.85,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        4030.2,
         4000.5,
         3885.3,
         3886.3,
@@ -587,7 +586,8 @@
         3734.6001,
         3677.8999,
         3635.8999,
-        3621.3999
+        3607.3,
+        3638.0
       ],
       "ok": true,
       "judgment": {
@@ -599,12 +599,11 @@
     "copper": {
       "label": "銅",
       "symbol": "HG=F",
-      "value": 5.49,
-      "change_pct": 1.38,
+      "value": 5.5,
+      "change_pct": 2.05,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        6.2195,
         6.2745,
         6.1825,
         6.0795,
@@ -633,7 +632,8 @@
         5.4115,
         5.383,
         5.416,
-        5.491
+        5.3885,
+        5.499
       ],
       "ok": true,
       "judgment": {
@@ -647,8 +647,8 @@
     "vix": {
       "label": "VIX",
       "symbol": "^VIX",
-      "value": 17.35,
-      "change_pct": 2.06,
+      "value": 15.68,
+      "change_pct": -7.76,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
@@ -681,7 +681,7 @@
         20.38,
         17.39,
         17.0,
-        17.35
+        15.68
       ],
       "ok": true,
       "judgment": {
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "岩手の日テレ系フジ系 経営統合へ"
+        "title": "トヨタと日産 提携交渉を開始へ"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "野村不動産が所得隠し 追徴課税"
+        "title": "JR西 全エリアで運賃を値上げへ"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "S&P エヌビディアを1段階格下げ"
+        "title": "楽天証券の漏えい 顧客5人が提訴"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "ソニーグループの本社ビル 売却へ"
+        "title": "セブン社長 地域別価格の導入検討"
       }
     ],
     "headline_count": 12
