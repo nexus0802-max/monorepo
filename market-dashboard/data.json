@@ -1,21 +1,19 @@
 {
-  "generated_at": "2026-12-24T08:56:12.730993+09:00",
+  "generated_at": "2026-12-25T08:53:20.860521+09:00",
   "weather": {
-    "weather": "partly_cloudy",
-    "label": "薄曇り",
-    "comment": "強弱まちまち。いつもどおり淡々と。"
+    "weather": "sunny",
+    "label": "晴れ",
+    "comment": "落ち着いた地合い。普段どおりで大丈夫です。"
   },
   "world": {
     "sp500": {
       "label": "S&P500",
       "symbol": "^GSPC",
-      "value": 7378.44,
-      "change_pct": 0.4,
+      "value": 7430.93,
+      "change_pct": 0.71,
       "above_ma20": true,
-      "above_ma50": false,
+      "above_ma50": true,
       "sparkline": [
-        7520.9302,
-        7619.3799,
         7592.3999,
         7561.6699,
         7416.5898,
@@ -43,25 +41,25 @@
         7196.6001,
         7301.3301,
         7349.1602,
-        7378.4399
+        7318.0698,
+        7378.4399,
+        7430.9302
       ],
       "ok": true,
       "judgment": {
-        "stars": 3,
-        "color": "warn",
-        "label": "中立"
+        "stars": 4,
+        "color": "good",
+        "label": "良好"
       }
     },
     "nasdaq100": {
       "label": "NASDAQ100",
       "symbol": "^NDX",
-      "value": 27865.04,
-      "change_pct": -0.12,
+      "value": 28003.51,
+      "change_pct": 0.5,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        27740.7891,
-        28374.25,
         28289.1895,
         27943.7402,
         27197.1504,
@@ -89,25 +87,25 @@
         27406.2891,
         27826.7598,
         27897.9199,
-        27865.043
+        27528.2598,
+        27865.0391,
+        28003.5117
       ],
       "ok": true,
       "judgment": {
-        "stars": 3,
-        "color": "warn",
-        "label": "中立"
+        "stars": 4,
+        "color": "good",
+        "label": "良好"
       }
     },
     "russell2000": {
       "label": "ラッセル2000",
       "symbol": "^RUT",
-      "value": 2688.78,
-      "change_pct": -0.26,
-      "above_ma20": false,
+      "value": 2701.4,
+      "change_pct": 0.47,
+      "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        2821.3799,
-        2846.26,
         2799.0601,
         2790.49,
         2742.9399,
@@ -135,24 +133,25 @@
         2667.8601,
         2687.1699,
         2695.6599,
-        2688.7798
+        2676.8701,
+        2688.78,
+        2701.3967
       ],
       "ok": true,
       "judgment": {
-        "stars": 1,
-        "color": "bad",
-        "label": "警戒"
+        "stars": 3,
+        "color": "warn",
+        "label": "中立"
       }
     },
     "nikkei_fut": {
       "label": "日経225先物",
       "symbol": "NIY=F",
-      "value": 61110.0,
-      "change_pct": 0.74,
+      "value": 60955.0,
+      "change_pct": 0.02,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        61885.0,
         61198.0,
         61065.0,
         59205.0,
@@ -181,7 +180,8 @@
         61500.0,
         61415.0,
         60660.0,
-        61110.0
+        60945.0,
+        60955.0
       ],
       "ok": true,
       "judgment": {
@@ -193,12 +193,11 @@
     "topix": {
       "label": "TOPIX(1306連動)",
       "symbol": "1306.T",
-      "value": 409.5,
-      "change_pct": -0.68,
+      "value": 412.9,
+      "change_pct": 0.83,
       "above_ma20": true,
-      "above_ma50": false,
+      "above_ma50": true,
       "sparkline": [
-        410.5,
         413.9,
         414.3,
         415.5,
@@ -227,13 +226,14 @@
         400.7,
         404.3,
         412.3,
-        409.5
+        409.5,
+        412.9
       ],
       "ok": true,
       "judgment": {
-        "stars": 2,
-        "color": "warn",
-        "label": "軟調"
+        "stars": 4,
+        "color": "good",
+        "label": "良好"
       }
     }
   },
@@ -241,12 +241,11 @@
     "usdjpy": {
       "label": "ドル円",
       "symbol": "JPY=X",
-      "value": 161.84,
-      "change_pct": 0.09,
+      "value": 161.93,
+      "change_pct": 0.2,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        159.734,
         159.875,
         159.78,
         159.523,
@@ -275,7 +274,8 @@
         161.496,
         161.691,
         161.692,
-        161.839
+        161.609,
+        161.931
       ],
       "ok": true,
       "judgment": {
@@ -287,13 +287,11 @@
     "dxy": {
       "label": "ドルインデックス",
       "symbol": "DX-Y.NYB",
-      "value": 106.35,
-      "change_pct": 0.18,
+      "value": 106.06,
+      "change_pct": -0.29,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        102.23,
-        102.91,
         103.17,
         103.41,
         103.55,
@@ -321,7 +319,9 @@
         106.05,
         106.29,
         106.16,
-        106.352
+        106.11,
+        106.37,
+        106.064
       ],
       "ok": true,
       "judgment": {
@@ -367,13 +367,11 @@
     "sox": {
       "label": "SOX(半導体)",
       "symbol": "^SOX",
-      "value": 9831.26,
-      "change_pct": -2.91,
+      "value": 9743.25,
+      "change_pct": -0.9,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        9998.3301,
-        10564.1104,
         10506.6699,
         10146.3203,
         9610.6504,
@@ -401,7 +399,9 @@
         10180.0303,
         10194.4102,
         10125.6201,
-        9831.2646
+        9662.6396,
+        9831.2695,
+        9743.2529
       ],
       "ok": true,
       "judgment": {
@@ -413,13 +413,11 @@
     "banks": {
       "label": "銀行(KBE)",
       "symbol": "KBE",
-      "value": 57.02,
-      "change_pct": 0.64,
+      "value": 57.54,
+      "change_pct": 0.91,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        66.3135,
-        66.1944,
         65.7476,
         65.9759,
         65.4894,
@@ -447,7 +445,9 @@
         56.5437,
         56.643,
         56.66,
-        57.02
+        56.7,
+        57.02,
+        57.54
       ],
       "ok": true,
       "judgment": {
@@ -459,13 +459,11 @@
     "energy": {
       "label": "エネルギー(XLE)",
       "symbol": "XLE",
-      "value": 61.54,
-      "change_pct": 1.64,
+      "value": 62.08,
+      "change_pct": 0.88,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        61.7977,
-        62.95,
         63.9036,
         64.5295,
         63.2679,
@@ -493,7 +491,9 @@
         58.301,
         59.652,
         60.55,
-        61.54
+        61.45,
+        61.54,
+        62.08
       ],
       "ok": true,
       "judgment": {
@@ -507,12 +507,11 @@
     "oil": {
       "label": "原油(WTI)",
       "symbol": "CL=F",
-      "value": 81.21,
-      "change_pct": -3.71,
+      "value": 80.93,
+      "change_pct": -0.44,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        86.53,
         88.74,
         88.56,
         85.72,
@@ -541,24 +540,24 @@
         81.25,
         81.94,
         84.34,
-        81.21
+        81.29,
+        80.93
       ],
       "ok": true,
       "judgment": {
-        "stars": 2,
-        "color": "warn",
-        "label": "やや荒い"
+        "stars": 4,
+        "color": "good",
+        "label": "平常"
       }
     },
     "gold": {
       "label": "金",
       "symbol": "GC=F",
-      "value": 3638.0,
-      "change_pct": 0.85,
+      "value": 3646.7,
+      "change_pct": 0.78,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        4000.5,
         3885.3,
         3886.3,
         3853.0,
@@ -587,7 +586,8 @@
         3677.8999,
         3635.8999,
         3607.3,
-        3638.0
+        3618.6001,
+        3646.7
       ],
       "ok": true,
       "judgment": {
@@ -599,12 +599,11 @@
     "copper": {
       "label": "銅",
       "symbol": "HG=F",
-      "value": 5.5,
-      "change_pct": 2.05,
+      "value": 5.51,
+      "change_pct": 1.89,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        6.2745,
         6.1825,
         6.0795,
         5.9975,
@@ -633,7 +632,8 @@
         5.383,
         5.416,
         5.3885,
-        5.499
+        5.411,
+        5.5135
       ],
       "ok": true,
       "judgment": {
@@ -647,13 +647,11 @@
     "vix": {
       "label": "VIX",
       "symbol": "^VIX",
-      "value": 15.68,
-      "change_pct": -7.76,
+      "value": 14.82,
+      "change_pct": -5.48,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        17.49,
-        18.7,
         19.3,
         22.91,
         25.46,
@@ -681,13 +679,15 @@
         20.38,
         17.39,
         17.0,
-        15.68
+        17.35,
+        15.68,
+        14.82
       ],
       "ok": true,
       "judgment": {
-        "stars": 4,
+        "stars": 5,
         "color": "good",
-        "label": "平常"
+        "label": "落ち着いている"
       }
     }
   },
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "トヨタと日産 提携交渉を開始へ"
+        "title": "電通過労自殺11年 問題の風化懸念"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "JR西 全エリアで運賃を値上げへ"
+        "title": "京成押上線 25日か26日再開目指す"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "楽天証券の漏えい 顧客5人が提訴"
+        "title": "ホンダ 日産に資本提携含め打診"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "セブン社長 地域別価格の導入検討"
+        "title": "建設労働者の「退職金」転売横行"
       }
     ],
     "headline_count": 12
