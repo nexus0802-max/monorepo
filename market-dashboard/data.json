@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T08:53:20.860521+09:00",
+  "generated_at": "2026-12-26T08:40:33.397908+09:00",
   "weather": {
-    "weather": "sunny",
-    "label": "晴れ",
-    "comment": "落ち着いた地合い。普段どおりで大丈夫です。"
+    "weather": "partly_cloudy",
+    "label": "薄曇り",
+    "comment": "強弱まちまち。いつもどおり淡々と。"
   },
   "world": {
     "sp500": {
@@ -89,7 +89,7 @@
         27897.9199,
         27528.2598,
         27865.0391,
-        28003.5117
+        28003.5098
       ],
       "ok": true,
       "judgment": {
@@ -135,7 +135,7 @@
         2695.6599,
         2676.8701,
         2688.78,
-        2701.3967
+        2701.3999
       ],
       "ok": true,
       "judgment": {
@@ -147,8 +147,8 @@
     "nikkei_fut": {
       "label": "日経225先物",
       "symbol": "NIY=F",
-      "value": 60955.0,
-      "change_pct": 0.02,
+      "value": 60735.0,
+      "change_pct": -0.34,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
@@ -181,24 +181,23 @@
         61415.0,
         60660.0,
         60945.0,
-        60955.0
+        60735.0
       ],
       "ok": true,
       "judgment": {
-        "stars": 4,
-        "color": "good",
-        "label": "良好"
+        "stars": 3,
+        "color": "warn",
+        "label": "中立"
       }
     },
     "topix": {
       "label": "TOPIX(1306連動)",
       "symbol": "1306.T",
-      "value": 412.9,
-      "change_pct": 0.83,
+      "value": 411.2,
+      "change_pct": -0.41,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        413.9,
         414.3,
         415.5,
         410.9,
@@ -227,13 +226,14 @@
         404.3,
         412.3,
         409.5,
-        412.9
+        412.9,
+        411.2
       ],
       "ok": true,
       "judgment": {
-        "stars": 4,
-        "color": "good",
-        "label": "良好"
+        "stars": 3,
+        "color": "warn",
+        "label": "中立"
       }
     }
   },
@@ -241,12 +241,11 @@
     "usdjpy": {
       "label": "ドル円",
       "symbol": "JPY=X",
-      "value": 161.93,
-      "change_pct": 0.2,
+      "value": 161.8,
+      "change_pct": -0.01,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        159.875,
         159.78,
         159.523,
         159.504,
@@ -275,7 +274,8 @@
         161.691,
         161.692,
         161.609,
-        161.931
+        161.809,
+        161.8
       ],
       "ok": true,
       "judgment": {
@@ -321,7 +321,7 @@
         106.16,
         106.11,
         106.37,
-        106.064
+        106.06
       ],
       "ok": true,
       "judgment": {
@@ -401,7 +401,7 @@
         10125.6201,
         9662.6396,
         9831.2695,
-        9743.2529
+        9743.25
       ],
       "ok": true,
       "judgment": {
@@ -599,8 +599,8 @@
     "copper": {
       "label": "銅",
       "symbol": "HG=F",
-      "value": 5.51,
-      "change_pct": 1.89,
+      "value": 5.45,
+      "change_pct": 0.81,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
@@ -633,7 +633,7 @@
         5.416,
         5.3885,
         5.411,
-        5.5135
+        5.455
       ],
       "ok": true,
       "judgment": {
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "電通過労自殺11年 問題の風化懸念"
+        "title": "ホンダ 日産に少額出資を検討"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "京成押上線 25日か26日再開目指す"
+        "title": "大手冬ボーナス 平均104万9千円"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "ホンダ 日産に資本提携含め打診"
+        "title": "「万博EVバス」190台を廃棄方針"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "建設労働者の「退職金」転売横行"
+        "title": "バルミューダ 北米での販売休止へ"
       }
     ],
     "headline_count": 12
