@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:40:33.397908+09:00",
+  "generated_at": "2026-12-27T08:22:02.490140+09:00",
   "weather": {
     "weather": "partly_cloudy",
     "label": "薄曇り",
@@ -241,11 +241,12 @@
     "usdjpy": {
       "label": "ドル円",
       "symbol": "JPY=X",
-      "value": 161.8,
-      "change_pct": -0.01,
+      "value": 161.81,
+      "change_pct": 0.12,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
+        159.875,
         159.78,
         159.523,
         159.504,
@@ -274,8 +275,7 @@
         161.691,
         161.692,
         161.609,
-        161.809,
-        161.8
+        161.809
       ],
       "ok": true,
       "judgment": {
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "ホンダ 日産に少額出資を検討"
+        "title": "麻生グループ企業姿勢 厳しい視線"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "大手冬ボーナス 平均104万9千円"
+        "title": "金利上昇 住み替え巡る相談急増か"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "「万博EVバス」190台を廃棄方針"
+        "title": "鬼滅コラボ 丸亀従業員が不正行為"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "バルミューダ 北米での販売休止へ"
+        "title": "急拡大するコメ兵 売上高5年で4倍"
       }
     ],
     "headline_count": 12
