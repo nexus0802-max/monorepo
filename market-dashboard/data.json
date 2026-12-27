@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:22:02.490140+09:00",
+  "generated_at": "2026-12-28T08:27:34.820710+09:00",
   "weather": {
     "weather": "partly_cloudy",
     "label": "薄曇り",
@@ -147,12 +147,11 @@
     "nikkei_fut": {
       "label": "日経225先物",
       "symbol": "NIY=F",
-      "value": 60735.0,
-      "change_pct": -0.34,
+      "value": 60480.0,
+      "change_pct": -0.42,
       "above_ma20": true,
-      "above_ma50": true,
+      "above_ma50": false,
       "sparkline": [
-        61198.0,
         61065.0,
         59205.0,
         58890.0,
@@ -181,13 +180,14 @@
         61415.0,
         60660.0,
         60945.0,
-        60735.0
+        60735.0,
+        60480.0
       ],
       "ok": true,
       "judgment": {
-        "stars": 3,
+        "stars": 2,
         "color": "warn",
-        "label": "中立"
+        "label": "軟調"
       }
     },
     "topix": {
@@ -241,12 +241,11 @@
     "usdjpy": {
       "label": "ドル円",
       "symbol": "JPY=X",
-      "value": 161.81,
-      "change_pct": 0.12,
+      "value": 161.92,
+      "change_pct": 0.07,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        159.875,
         159.78,
         159.523,
         159.504,
@@ -275,7 +274,8 @@
         161.691,
         161.692,
         161.609,
-        161.809
+        161.809,
+        161.918
       ],
       "ok": true,
       "judgment": {
@@ -287,12 +287,11 @@
     "dxy": {
       "label": "ドルインデックス",
       "symbol": "DX-Y.NYB",
-      "value": 106.06,
-      "change_pct": -0.29,
+      "value": 106.14,
+      "change_pct": 0.08,
       "above_ma20": true,
       "above_ma50": true,
       "sparkline": [
-        103.17,
         103.41,
         103.55,
         103.49,
@@ -321,7 +320,8 @@
         106.16,
         106.11,
         106.37,
-        106.06
+        106.06,
+        106.142
       ],
       "ok": true,
       "judgment": {
@@ -507,12 +507,11 @@
     "oil": {
       "label": "原油(WTI)",
       "symbol": "CL=F",
-      "value": 80.93,
-      "change_pct": -0.44,
+      "value": 80.21,
+      "change_pct": -0.89,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        88.74,
         88.56,
         85.72,
         86.01,
@@ -541,7 +540,8 @@
         81.94,
         84.34,
         81.29,
-        80.93
+        80.93,
+        80.21
       ],
       "ok": true,
       "judgment": {
@@ -553,12 +553,11 @@
     "gold": {
       "label": "金",
       "symbol": "GC=F",
-      "value": 3646.7,
-      "change_pct": 0.78,
+      "value": 3643.5,
+      "change_pct": -0.09,
       "above_ma20": false,
       "above_ma50": false,
       "sparkline": [
-        3885.3,
         3886.3,
         3853.0,
         3864.2,
@@ -587,7 +586,8 @@
         3635.8999,
         3607.3,
         3618.6001,
-        3646.7
+        3646.7,
+        3643.5
       ],
       "ok": true,
       "judgment": {
@@ -599,12 +599,11 @@
     "copper": {
       "label": "銅",
       "symbol": "HG=F",
-      "value": 5.45,
-      "change_pct": 0.81,
+      "value": 5.55,
+      "change_pct": 1.69,
       "above_ma20": true,
       "above_ma50": false,
       "sparkline": [
-        6.1825,
         6.0795,
         5.9975,
         5.976,
@@ -633,7 +632,8 @@
         5.416,
         5.3885,
         5.411,
-        5.455
+        5.455,
+        5.547
       ],
       "ok": true,
       "judgment": {
@@ -727,19 +727,19 @@
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "麻生グループ企業姿勢 厳しい視線"
+        "title": "三井住友FG 印大手銀の買収検討"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "金利上昇 住み替え巡る相談急増か"
+        "title": "ブドウ食べ尽くされ シカ被害深刻"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "鬼滅コラボ 丸亀従業員が不正行為"
+        "title": "ベランダない家 理由は「動線」"
       },
       {
         "source": "Yahoo!ニュース経済",
-        "title": "急拡大するコメ兵 売上高5年で4倍"
+        "title": "「あけおめ退職」の連鎖 どう防ぐ"
       }
     ],
     "headline_count": 12
